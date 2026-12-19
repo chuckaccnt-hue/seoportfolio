@@ -1,0 +1,15 @@
+# Chuck Abestado — SEO & AI Search Specialist Portfolio
+
+> Full-spectrum SEO Coordinator and Technical Specialist (6+ years of experience, 145+ client accounts managed) focusing on Technical SEO, Local SEO, On-Page/Off-Page strategy, and AI Search (AIO/GEO). Based in Cebu City, Philippines.
+
+## Key Pages
+- [Home](https://chuckaccnt-hue.github.io/seoportfolio/): Overview of SEO and AI search capabilities.
+- [About & Experience](https://chuckaccnt-hue.github.io/seoportfolio/about/): Work history (myportalmarketing.com, Jestik.com), education, and contact details.
+- [Case Studies](https://chuckaccnt-hue.github.io/seoportfolio/case-studies/): Technical SEO indexing/ghost-page fixes, developer ticket specs, and multi-location local SEO work.
+- [AI Search (AIO/GEO)](https://chuckaccnt-hue.github.io/seoportfolio/ai-search/): Repeatable AI citation tracking, answer-first content brief, multi-brand prioritization matrix, editorial QA example, and crawler controls.
+- [Tools & Stack](https://chuckaccnt-hue.github.io/seoportfolio/tools/): GSC, GA4, SEMrush, Screaming Frog, Bing Webmaster Tools, IndexNow, WordPress, and Duda.
+
+## Contact
+- Email: chuckaccnt@gmail.com
+- LinkedIn: https://www.linkedin.com/in/chuck-abestado/
+- GitHub: https://github.com/chuckaccnt-hue/seoportfolio
