@@ -33,3 +33,16 @@ How I manage AI-answer visibility, entity consistency, and crawler rules across 
 * **robots.txt Trade-Offs:** Deliberately allow search-index crawlers (`OAI-SearchBot`, `PerplexityBot`) for live answer citations while making explicit leadership decisions on model-training crawlers (`GPTBot`, `ClaudeBot`, `Google-Extended`).
 * **Bing & IndexNow:** Verify every domain in **Bing Webmaster Tools** via DNS (Cloudflare / SiteGround) and automate **IndexNow** submissions.
 * **Hype Filter (`llms.txt`):** Treat `llms.txt` as experimental—never a substitute for clean HTML, `Organization`/`Service` schema with `sameAs` links, and consistent off-site company facts.
+
+## 4. Multi-Brand Prioritization Matrix (9-Site Sample)
+How I triage weekly AI-agent audit findings across distinct operating companies:
+
+| Priority | Company Type | Primary Focus | Action / Owner |
+| :--- | :--- | :--- | :--- |
+| **P1 (High)** | Fire Protection & Construction | Technical indexing + Multi-state Local SEO (IL, MI, IN, OH, ON) | Fix crawl/canonical errors with Dev; align GBP & trade listings |
+| **P2 (Med)** | Property Management | Local service pages + Answer-first FAQs | Brief writer on renter/owner question gaps |
+| **P3 (Growth)** | AI Automation & Custom Software | Entity consistency (`sameAs`) + AI citation tracking | Audit ChatGPT/Perplexity prompts; earn B2B directory mentions |
+
+## 5. Before vs. After Editorial QA Example
+* **Raw AI Draft (Before):** *"Fire sprinkler inspections are a super important part of keeping your commercial building safe and compliant in today's ever-changing regulatory landscape. Depending on various factors, business owners should reach out to professionals regularly."*
+* **Answer-First Edit (After — 42 words):** *"Commercial buildings in Illinois must follow NFPA 25 and local Authority Having Jurisdiction (AHJ) rules, requiring weekly visual gauge checks, quarterly flow-switch tests, annual full-system inspections, and five-year internal pipe assessments performed by a licensed fire protection contractor."*
