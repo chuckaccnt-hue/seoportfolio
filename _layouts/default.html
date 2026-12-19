@@ -5,6 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ page.title | default: site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}" />
+  <link rel="canonical" href="{{ page.url | absolute_url }}" />
+
+  <!-- Open Graph for clean Slack / LinkedIn / Email previews -->
+  <meta property="og:title" content="{{ page.title | default: site.title }}" />
+  <meta property="og:description" content="{{ page.description | default: site.description }}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{{ page.url | absolute_url }}" />
+
+  <!-- Person + ProfilePage Schema (Entity SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Chuck Abestado",
+      "jobTitle": "SEO & AI Search Specialist",
+      "url": "https://chuckaccnt-hue.github.io/seoportfolio/",
+      "email": "mailto:chuckaccnt@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cebu City",
+        "addressCountry": "PH"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/chuck-abestado/",
+        "https://github.com/chuckaccnt-hue/seoportfolio"
+      ]
+    }
+  }
+  </script>
+
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}" />
 </head>
 <body>
