@@ -124,4 +124,71 @@ blockquote, pre {
   font-size: 0.9rem;
 }
 .site-footer a { color: var(--accent); text-decoration: none; }
-.muted { color: var(--muted); font-size: 0.82rem; margin-top: 0.25rem; }
+.muted { color: var(--muted); font-size: 0.82rem; margin-top: 0.25rem; }0
+
+/* ===== Mobile Responsiveness ===== */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Allow wide tables (like the 9-site matrix) to scroll sideways on phones */
+table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  /* Stack header logo and nav links cleanly */
+  header .container,
+  .site-header .container,
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  nav ul,
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1rem;
+    padding: 0;
+    margin: 0;
+  }
+
+  /* Comfortable tap targets for mobile thumbs */
+  nav a,
+  .nav-links a {
+    display: inline-block;
+    padding: 0.25rem 0;
+  }
+
+  /* Scale headings down slightly so they don't break awkwardly */
+  h1 {
+    font-size: 1.75rem;
+    line-height: 1.25;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  /* Tighten card padding on small screens */
+  .card {
+    padding: 1.1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
