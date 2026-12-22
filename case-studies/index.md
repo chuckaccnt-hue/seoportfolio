@@ -45,3 +45,23 @@ Verification: Confirm 200 status via live header check, inspect XML sitemap outp
 | Organic Image & Local Pack Clicks | 310 / mo | 640 / mo | Google Search Console |
 | Organic Impressions (Target Cities) | 11,400 / mo | 24,900 / mo | Google Search Console |
 | Qualified Estimate Form Events | 12 / mo | 27 / mo | GA4 Key Events |
+
+---
+
+## 3. Link Building & Authority Acquisition
+I focus on **relevance-first, white-hat link acquisition** that strengthens both traditional search rankings and entity credibility across AI-generated answers—never low-quality PBNs or mass-blast guest post schemes.
+
+### Core Acquisition Strategies
+* **Local & Trade Citations (NAP Consistency):** Building and auditing high-trust industry directories, local chambers of commerce, licensing boards, and manufacturer/partner pages—critical for home services, commercial trades, and multi-location brands.
+* **Unlinked Brand Mentions & Digital PR:** Monitoring brand and project mentions to convert unlinked references into authoritative backlinks and strengthen off-site entity consistency for AI Overviews, ChatGPT, and Perplexity.
+* **Resource & Link-Worthy Assets:** Creating data-backed guides, local compliance checklists, and comparison tables that industry partners, associations, and bloggers naturally reference.
+* **Broken Link & Competitor Gap Audits:** Identifying dead external resources in a niche and pitching updated replacement content, alongside systematic competitor backlink gap analysis (via Semrush / Ahrefs).
+
+### Quality & Risk Control Framework
+Every prospective link target is vetted before outreach:
+| Check | What I Verify |
+| :--- | :--- |
+| **Topical Relevance** | Does the site genuinely cover the client's industry, trade, or geographic market? |
+| **Organic Visibility** | Does the domain earn real search traffic (not just inflated DR/DA metrics)? |
+| **Editorial Standards** | Is the content human-written, clean, and free of spammy outbound links? |
+| **Link Attributes** | Proper use of editorial links, `rel="sponsored"` for paid placements, and natural anchor text. |
